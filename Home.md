@@ -1,2 +1,2 @@
 Impressions  
-![Built](./stay.png)
+![Built](./wiki/stay.png)
